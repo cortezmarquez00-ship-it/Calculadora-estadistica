@@ -1,4 +1,4 @@
-# 📊 Calculadora Estadística
+# 📊 Calculadora estadistica
 
 ¡Bienvenido a la aplicación web!
 
